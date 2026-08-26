@@ -1,0 +1,117 @@
+
+
+   ACCTG 6000 - 002 Financial Accounting 
+   =====================================
+
+   * Revenue - income recieved from operations including loans (not really income)
+
+   * Expenses - Fees and expenses that come from operations
+
+   * Net income - Revenue minus (-) Expenses which gives us the net income from 
+   		  operating
+
+   > Balance Sheet
+   ---------------
+
+   The balance sheet must match the Assets - Liabilities + Equity. This key 
+   financial statement is the center of accounting statements. 
+
+   * Assets - Things a company uses to produce revenue 
+   	      (cash, equipment, materials, Inventory) 
+
+   * Current Assets - Assets that will churn after approx 1 year lifespan
+
+   	* Accounts Recievable - Money owed that is not currently on hand but is 
+   			  	expected to be paid. 
+
+	* Prepaid Insurance - Benefits of an insurance policy that was purchased 
+			      initially and depreciatees over the life of the 
+			      policy 
+
+   * Long Term Assets - Assets that will last longer than a 1 year lifespan
+
+      * PPE (property, plant, equipment) - tangible assets that produce income
+      					   depreiciates over time, this is called
+					   accumulated depreciation and it shows 
+					   as a negative balance. 
+
+      * Goodwill - ambiguous value to assets that is non tangible. 
+      		   This would be like emotions or reputations around 
+		   the assets or company. 
+
+   * Liabilities & Equity - Opposite of an asset, not inheriently bad but 
+   			    represents the future payments the company will
+			    need to make. 
+
+      * Accounts payable - Payments or bills due in the future. Opposite of 
+      			   accounts recievable 
+
+      * Wages payable - Future employee payments for employee salaries. 
+
+      * Rent, short term tax payable - building upcost and taxes from operation 
+      				       income which may not be payable yet as 
+				       this can be broken up by the annual amount.
+
+      * Bonds - Debt payments usually semi annually to entities that own the 
+      		debt of the company / Gov. 
+
+   * Equity - Returns from investing in the company. Sometimes in cash or in 
+   	      intangibles such as stock.
+
+      * Common Stock - 
+
+      * Additional Paid-in Capital - Seed money that is given or physical 
+      				     property that is given to operate the 
+				     business which leads to income. 
+
+      * Retained Earnings - Money that is saved by the company 
+      			    (hidden income statement) 
+
+   > Income Statement
+   ------------------
+
+   The snapshot of how the company did regardless of the balance sheet as this is more clear of how the company is operating and doing. 
+
+   * Revenues - the amount of income the company has earned this money may not 
+    		have been paid out yet but is expected to be. 
+
+   * Cost of Goods Sold (COGS) - The inventory you sold and what it costed to you. 				   Basically if you sell something its the cost of 
+   				 doing so in terms of the materials of the items.
+				 This includes labor, machines, etc. called direct
+				 cost.
+
+   * Other Operating Expenses - such as insurance, depreciation of assets, rent, 
+   				just things that cost money to run the business.
+
+   * Operating Income - Income from the core business Revenue - Expenses
+
+   * Other income - Dividends or investments the company has made 
+
+   * Interest expense - the amount of interest on loans that the company is paid
+
+   * Net Income - The amount a company has made total in the period of time. 
+   		  This is stored in the balance sheet as Retained Earnings.
+
+
+
+   > Statement of Stock Holder Equity
+   ----------------------------------
+
+   The change of how stock holder equity has occurred over the period of time. This shows how repurchases of stock, and net incomes affect the value of the stock holders. Dividends to owners will show up like a loss since they are paying this money out to investors. 
+
+
+   > Cash Flow Statement
+   ---------------------
+
+   * Cash Flow from Operations - Breakout of how incomes are cash valued. 
+   				 Income can include items that are not cash. 
+				 This removes this and only shows the inflow or 
+				 outflow of cashes. Quality earnings are shown 
+				 here if the Net Cash provided by Operating 
+				 Activities is high. 
+
+   * Cash from Investing Activities - Cash payments or receipts from investing activities specifically long term assets. 
+
+   * Cash from Financing Activities - Cash that has been recieved from a loan, repayments of loans, cash investments from owners, etc. 
+
+   * Net changes of Cash - the beginning cash - the end. 
