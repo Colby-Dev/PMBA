@@ -1,0 +1,88 @@
+
+
+
+   Module 1: Financial Account for MBAs
+   ====================================
+
+   > Reporting on Business Activities
+   ----------------------------------
+
+   	The main objective of financial reporting is to provide users with information that supports investment and management decisions. People who use this information are: 
+
+	* Investors - used to judge a company's performance to make 
+		      estimates of the companies securities
+
+	* Lenders - used to assess the company's ability to repay its
+		    debts and to determine how to manage its credit risk
+
+	* Company managers - used to inform decisions about where to 
+			     invest scarce resources in the company like 
+			     cash, labor etc. 
+
+	To analyze and use accounting information from financial documents we must consider and understand how they apply to the larger context. These activities are affectedby business forces such as markets, pressures, etc. The three activities that occur at every firm are: 
+
+	* Operating activities - companies hiring, manufacturing, 
+				 delivering services, etc. just everyday 
+				 things from a company operating
+
+	* Investing activities - Companies acquiring land, buildings, 
+				 equipment, etc. 
+
+	* Financing activites - Companies raise cash to fund the operating
+				and investing activities. This includes 
+				selling stock to investors and borrowing.
+
+	A company's business plan reflects how it will achieve its goals, this is typically referred to as its business strategy. A plan's sucess depends on the analysis of supply and demand. 
+
+
+   > Financial Statements: Demand and Supply
+   -----------------------------------------
+
+   	The demand for financial statments comes from multitude of reasons. Primarily, companies looking to statisfy stakeholders (investors, creditors, employees) and regulators like governments and regulatory agencies. 
+
+	> Managers and employees
+	------------------------
+
+	Stakeholders like managers and emnployees are interested in the company's performance
+	as this indicates how well they are performing as a whole. This indicates to managers
+	successful areas and lacking areas.
+
+	> Investment Analysis and Information Intermediaries
+	----------------------------------------------------
+
+	Investment analyst are predicting the company's future performance and how this will
+	affect the stock price. They review these statements for valuing companies in terms 
+	of stock prices and the ability to raise capital. 
+
+	> Creditors and Suppliers
+	-------------------------
+
+	Banks and creditors demand these statements to assess the loan details these 
+	companies need. Financing is one core peice of public companies so any information 
+	regarding the ability to pay back loans they take is critical. Covenants are 
+	something these lenders use to establish rules around lending, such as requiring
+	companies maintain a certian level of valuation or cash. 
+
+	Suppliers also can establish credit terms, and adjust contract commitments to 
+	comapnies in the section and specifically. 
+
+	> Stockholders and Directives
+	-----------------------------
+
+	Current stockholders use these statements to asses the value of the company in which
+	they own shares. This helps evaluate them on a basis of how well they are able to 
+	produce profit and their fundamental value. This processes is called fundemental 
+	analysis. 
+
+	Directors assess managers performances on these statements and adjust the business 
+	to focus on optimizing parts of the business. 
+
+	> Customers and Strategic Partners
+	----------------------------------
+
+	Customers demand accounting information to assess a company's ability to provide products or services that partners or customers rely on. This helps customers and suppliers understand if a company will be reliable or if its reasonable to pursue a partnership. 
+
+	> Political and Tax Agencies
+	----------------------------
+
+	
