@@ -82,7 +82,218 @@
 
 	Customers demand accounting information to assess a company's ability to provide products or services that partners or customers rely on. This helps customers and suppliers understand if a company will be reliable or if its reasonable to pursue a partnership. 
 
-	> Political and Tax Agencies
-	----------------------------
+	> Regulators and Tax Agencies
+	-----------------------------
 
+	Regulators like the SEC demand these accounting statements to implement policies and regulate companies to so they meet a certain standard. In exchange the regulators and tax agencies take into account these businesses when laws and policies are created. 
+
+	> Voters and Their Representatives
+	----------------------------------
+
+	Voters and the general public demand these statements for policy decisionsas well. This informs the public and who they elect on economic and taxation issues which can influence policy and company behavior. 
+
+   > Supply of Information
+   -----------------------
+
+   	The quantity and quality of accounting information that companies supply are determined by the cost / gain the company has. While other countries have regulations around what companies must provide in terms of information, the U.S. requires companies to submit two main SEC filings: 
+
+	* Form 10K - AUDITED annual report that includes for financial statments,
+		     with notes and discussion from management about the results. 
+
+	* Form 10Q - UNAUDITED quarterly report that includes summaries of the 
+		     four financial statements, with limited disclosures. 
+
+	> Benefits of Disclosure
+	------------------------
+
+	Other than being required to by law, Companies report this information since it can have benefits for them. Reporting this allows all stakeholders and business partners to see how the company is doing. Companies understand this and are required to show audited statements to ensure they comply with the law. 
+
+	> Cost of Disclosure
+	--------------------
+
+	The cost of disclosure for companies can be very damaging if not considered. Thankfully the SEC created the the FD (Fair Disclosure) so companies must report this information in full and not hide it from investors and the public: 
+
+	* Preparation and Dissemination cost - The cost of auditing the 
+					       information and complying with 
+					       SEC rules. 
+
+	* Competitive Disadvantages - Disclosing product or segment sucesses can 
+				      impact the advantage these companies have 
+				      over competitors. 
+
+	* Litigation - By showing these numbers this may create expectations and
+		       mislead investors which would result in lawsuits that are
+		       costly. 
+
+	* Political costs - Highly visible companies can face political and 
+			    public pressure.
+
+   > International Accounting Standards
+   ------------------------------------
+
+   	The financial accounting standards board (FASB) issues accounting standards with the SEC to create guidelines on how these companies must report audited financial results called GAAP (Generally Accepted Accounting Principles). This and other regulations around the world seek to: 
+
+	* Improve the quality of financial reports
+	* Benefit investors, and market participants 
+	* Reduce cost of preparing financial statements
+	* Make capital markets more efficient
+
+   > Structure of Financial Statements
+   -----------------------------------
+
+   	Companies issue four main financial statements on a quarterly, semiannually, annual basis for the fiscal years which differ from company to company. These statements hold specific purposes as shown below: 
+
+	1) Balance Sheet
+	----------------
+
+		A balance sheet reports a companies financial positon at a point in time. It is made up of the Assets (A company's resources), Liabilities (Nonowner Financing), and Equity (Owner Financing). Equity can include owner financing, so the owners putting money into the business, when a non owner does this (like a bank) this is considered a liability. This balance between financing and the resources can be expressed in the Accounting equation: Assets = Liabilities + Equity
+
+	> Short- and Long-term Assets
+	-----------------------------
+
+		Assets are resources that a company has at its disposal at said point in time. On the balance sheet, we can see short term assets as the quickest to generate cash (within 1 year of balance sheet filing) and long term assets as the longest to (over 1 year of filing). 
+
+	> Financing: Owners and Nonowners
+	---------------------------------
+
+		To pay for assets, companies must use owner financing or nonowners financing (creditors or lenders). Nonowners require payments in installments or lumpsums and not paying back will lead to bad consquences. The owners financing does not need to be paid back on a timeframe. 
+
+	2) Income Statement
+	-------------------
+
+		An income statment reports on the company's performance and list line items for revenues and expenses. Revenues - expenses = the bottom line or net income. This is also referred to as profit or loss. 
+
+	> Cost of Goods Sold (COGS) 
+	---------------------------
+
+		The cost to the business for the materials and manufacturing of the materials into the product to sell. We can find the gross profit from taking the total revenues - COGS. 
+
+	> Selling, general, and admin expenses (SG&A)
+	---------------------------------------------
+
+		This is overhead which includes salaries, marketing, HR, IT and cost essential to running the business besides purchasing inventory which is included in COGS. 
+
+	> Net income/loss
+	-----------------
+
+		Net income is found by the net revenues - net expenses. To generate income companies use operating activities, like selling products/services. These operating activities are created from input markets (buying inventory) or expenses and output markets (sales) revenue. We also view net income as a percent of sales called Relative profitability which helps determine profit levels. 
+
+	3) Statement of Stockhlders' Equity
+	-----------------------------------
+
+		The Statement of Stocksholders' Equity reports the year-over-year change in the equity accounts reported on the balance sheet. This statement shows the beginning balance, the activity over the year (for annual reporting), and the ending balance. Companies classify the changes into different categories in the statement: 
 	
+	* Common Stock and Additional paid-in capital - Stockholders' net 
+							contributions to the 
+							company. 
+
+	* Retained Earnings - net income over life of the company, minus all 
+			      dividends ever paid and stock repurchases. 
+
+	* Other equity - consist of other amounts
+
+	> Common Stock and Additional paid-in
+	-------------------------------------
+
+		The assets recieved from issuing stock to stockholders. Stockholders can be the public or other entities. 
+
+	> Retained Earnings
+	-------------------
+
+		Represent the cumulative total amount of income the company has earned and that has been retained in the business. We show this by using the beginning balance + net income for the period - dividends over the lifetime = ending retained earnings. 
+	
+	4) Statement of Cash Flows
+	--------------------------
+
+		Statement of cash flows reports the change in the company's cash balance over a period of time. This shows the cash inflows and outflows from operating, investing, and financing activities over a period of time. 
+
+	> Operating Activities
+	----------------------
+
+		Net cash generated from operating the business such as selling products / services
+
+	> Investing Activities
+	----------------------
+
+		cash changing from investments, this includes outflowing cash from puchasing PPE and inflows for sales and purchases of securities. Buying PPE reduces cash but is an asset. 
+
+	> Financing Activities
+	----------------------
+
+		Cash flows from borrowing and repayment of debt, sales, repurchaasing of stock. 
+
+
+   > Information Beyond Financial Statements
+   -----------------------------------------
+
+   	Important information for the company's financials are also on other sources than the 4 financial statments. They are: 
+
+	* Management Discussion and Analysis (MD&A) 
+	* Independent Auditor report
+	* Financial statement footnotes
+	* Regulatory filings, including proxy statements
+	* Environmental, Social, and Governance (ESG) 
+
+
+	> Managerial Choices in Financial Accounting
+	--------------------------------------------
+
+		GAAP allows companies and managers at those companies to prepare financial statements in unique ways all while following a guideline. This allows them to report assets, liabilities, and equity amounts in ways unique to their company. One of these is estimates around the three areas as they are not always straightforward. Sarbanes-Oxley Act (SOX) was created to ensure at least some accountability is taken by having the CFO and CEO sign off on the accuracy of the statements. 
+	
+	> Return on Assets
+	------------------
+
+		ROA is an important figure as it allows us to assess the return on the company in terms of profits to assets. It takes the profit and divides this by the total assets to find how well a company is utilizing its assets to generate profits. (profts / assets) 
+
+	> Components of Returns on Assets
+	---------------------------------
+
+		* Profitability relates profits to sales - the profit margin (PM)
+							   it reflects 
+							   profitability to sales
+							   (net income / sales)
+
+		* Productvity relates sales to assets - Asset tunrover, 
+							sales generated by each 
+							dollar of assets. 
+
+	> Return on Equity
+	------------------
+
+		Net income / average stockholder equity. Average equity is defined by (beginning year equity + ending year equity) / 2. This shows us how the return to stockholders is changing overtime from previous statements. 
+
+	> Analyzing the Competitive Environment
+	---------------------------------------
+
+		Financial statements matter as they increase or decrease stock price massively. They also allow ratings agencies and creditors to vet the companies before lending to them as stable or unstable investments. Financial statements are influenced by market forces though which makes us consider the broader context of the market: 
+		
+	> Industry competition - Competition and rivalry raise the cost of doing 
+				 business
+
+	> Bargaining power of buyers - Buyers can extract price concessions and
+				       demand higher level of services reducing 
+				       profits. 
+
+	> Bargaining power of suppliers - Suppliers can demand higher prices and
+					  earlier payments reducing profits. 
+
+	> Threat of substitution - As substitution products emerge this creates
+				   less demand and sales for the original lowering
+				   prices.
+
+	> Threat of entry - New market entrants increase competition and product 
+			    diversity. 
+
+   > SWOT Analysis of the Business Environment
+   -------------------------------------------
+
+   	SWOT stands for strengths, weaknesses, opprotunities, and threats. This analysis is an alternative to the five forces. This approach is possible accross industries. SWOT has two factors: 
+
+	* Internal strengths (+) and weaknesses (-) 
+	
+	* External opprotunities (+) and threats (-) 
+
+   > Analyzing Competitive Advantage
+   ---------------------------------
+
+   	The goal of analyzing competitive advantages is to identify sustainable operating income and cash flow. We determine this by identifying the barriers to entry in the market, product differentiation, cost leader, strategic plans, and sustainability and validity. 
